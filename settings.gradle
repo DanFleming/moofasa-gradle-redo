@@ -1,0 +1,2 @@
+rootProject.name = 'moofasa'
+include 'backend', 'webapp'
